@@ -37,6 +37,15 @@ name: Build USUM Stage 1 IPA
 
 on:
   workflow_dispatch:
+  # Temporary: dispatch via the API returns 422 "Actions has been disabled"
+  # even though the repo permissions read enabled=true. A push trigger
+  # lets the build run from this branch until that is resolved.
+  # Scoped to this branch only; remove once dispatch works again.
+  push:
+    branches: [stage1-usum-single-screen]
+    paths:
+      - '.github/workflows/build-usum-stage1-ipa.yml'
+      - 'ManicEmu/**'
 
 jobs:
   build-unsigned-ipa:
