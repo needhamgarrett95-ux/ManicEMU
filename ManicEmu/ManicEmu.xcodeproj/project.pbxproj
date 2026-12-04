@@ -340,6 +340,8 @@
 		00000000000051A100000159 /* UIStackViewExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57BF60FB2FE3214B0073D318 /* UIStackViewExtensions.swift */; };
 		00000000000051A10000015A /* TriggerProManageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D4839F3020EDA70030A771 /* TriggerProManageView.swift */; };
 		00000000000051A10000015B /* PlayViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 575FF91C2D350F170043B2F3 /* PlayViewController.swift */; };
+		38C9AE5CACF7F7F1D741F09C /* SingleScreenUSUMOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5E4F478ED653B819E956C0A /* SingleScreenUSUMOverlay.swift */; };
+		BA27ED901A60FB0753EB80C9 /* USUMInputMacroBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9D95A71B4F90743E240432B /* USUMInputMacroBridge.swift */; };
 		00000000000051A10000015C /* MultiDiscBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D4844F302330030030A771 /* MultiDiscBuilderView.swift */; };
 		00000000000051A10000015D /* GameMetadataView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D941F4302BFC8700C06208 /* GameMetadataView.swift */; };
 		00000000000051A10000015E /* MCD.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5706B0442DFBF7BC0066122E /* MCD.swift */; };
@@ -710,6 +712,8 @@
 		575A39D42DCD9C7100B28FC2 /* LibretroCoverSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 575A39D32DCD9C7000B28FC2 /* LibretroCoverSearchView.swift */; };
 		575FF8E82D34A6DF0043B2F3 /* System.swift in Sources */ = {isa = PBXBuildFile; fileRef = 575FF8E72D34A6DF0043B2F3 /* System.swift */; };
 		575FF91D2D350F210043B2F3 /* PlayViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 575FF91C2D350F170043B2F3 /* PlayViewController.swift */; };
+		BCED3A97F03F1FE8E839DFFA /* SingleScreenUSUMOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5E4F478ED653B819E956C0A /* SingleScreenUSUMOverlay.swift */; };
+		D96F75FA0B7ADC573FE30152 /* USUMInputMacroBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9D95A71B4F90743E240432B /* USUMInputMacroBridge.swift */; };
 		57605FFC2D20F28100A98B0C /* ImportViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57605FFB2D20F28100A98B0C /* ImportViewController.swift */; };
 		57605FFE2D20F29000A98B0C /* SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57605FFD2D20F29000A98B0C /* SettingsViewController.swift */; };
 		576060182D22BC5900A98B0C /* PersistedKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 576060172D22BC5200A98B0C /* PersistedKit.swift */; };
@@ -1163,6 +1167,8 @@
 		579094C2303C7D9100A53656 /* UIStackViewExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57BF60FB2FE3214B0073D318 /* UIStackViewExtensions.swift */; };
 		579094C3303C7D9100A53656 /* TriggerProManageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D4839F3020EDA70030A771 /* TriggerProManageView.swift */; };
 		579094C4303C7D9100A53656 /* PlayViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 575FF91C2D350F170043B2F3 /* PlayViewController.swift */; };
+		81249074440882183C8D8AD4 /* SingleScreenUSUMOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5E4F478ED653B819E956C0A /* SingleScreenUSUMOverlay.swift */; };
+		58412146920325CF8820A29F /* USUMInputMacroBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9D95A71B4F90743E240432B /* USUMInputMacroBridge.swift */; };
 		579094C5303C7D9100A53656 /* MultiDiscBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D4844F302330030030A771 /* MultiDiscBuilderView.swift */; };
 		579094C6303C7D9100A53656 /* GameMetadataView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D941F4302BFC8700C06208 /* GameMetadataView.swift */; };
 		579094C7303C7D9100A53656 /* MCD.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5706B0442DFBF7BC0066122E /* MCD.swift */; };
@@ -1790,6 +1796,8 @@
 		57CDCEA92FD5CBD3005BA4C8 /* ServiceIconView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A392D5B22E9796B800F920E7 /* ServiceIconView.swift */; };
 		57CDCEAB2FD5CBD3005BA4C8 /* A2600.swift in Sources */ = {isa = PBXBuildFile; fileRef = 573CEE7F2F2338B700EA24F1 /* A2600.swift */; };
 		57CDCEAE2FD5CBD3005BA4C8 /* PlayViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 575FF91C2D350F170043B2F3 /* PlayViewController.swift */; };
+		FE83245F44B1998761A684A1 /* SingleScreenUSUMOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5E4F478ED653B819E956C0A /* SingleScreenUSUMOverlay.swift */; };
+		4B1E617E86D9DD796F550DC3 /* USUMInputMacroBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9D95A71B4F90743E240432B /* USUMInputMacroBridge.swift */; };
 		57CDCEB02FD5CBD3005BA4C8 /* MCD.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5706B0442DFBF7BC0066122E /* MCD.swift */; };
 		57CDCEB12FD5CBD3005BA4C8 /* ProHUDExtentions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57B6EBF22D769905002E619C /* ProHUDExtentions.swift */; };
 		57CDCEB22FD5CBD3005BA4C8 /* EmulationCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57BA59B42E3F13C900110849 /* EmulationCore.swift */; };
@@ -2695,6 +2703,8 @@
 		575F03BA2DD5E46B00950399 /* platform_darwin.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = platform_darwin.m; path = ../Dependencies/Libretro/frontend/drivers/platform_darwin.m; sourceTree = SOURCE_ROOT; };
 		575FF8E72D34A6DF0043B2F3 /* System.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = System.swift; sourceTree = "<group>"; };
 		575FF91C2D350F170043B2F3 /* PlayViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayViewController.swift; sourceTree = "<group>"; };
+		E9D95A71B4F90743E240432B /* USUMInputMacroBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USUMInputMacroBridge.swift; sourceTree = "<group>"; };
+		C5E4F478ED653B819E956C0A /* SingleScreenUSUMOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SingleScreenUSUMOverlay.swift; sourceTree = "<group>"; };
 		57605FFB2D20F28100A98B0C /* ImportViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportViewController.swift; sourceTree = "<group>"; };
 		57605FFD2D20F29000A98B0C /* SettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewController.swift; sourceTree = "<group>"; };
 		576060172D22BC5200A98B0C /* PersistedKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistedKit.swift; sourceTree = "<group>"; };
@@ -8012,6 +8022,8 @@
 			isa = PBXGroup;
 			children = (
 				575FF91C2D350F170043B2F3 /* PlayViewController.swift */,
+				E9D95A71B4F90743E240432B /* USUMInputMacroBridge.swift */,
+				C5E4F478ED653B819E956C0A /* SingleScreenUSUMOverlay.swift */,
 			);
 			path = VIewControllers;
 			sourceTree = "<group>";
@@ -14981,6 +14993,8 @@
 				00000000000051A100000159 /* UIStackViewExtensions.swift in Sources */,
 				00000000000051A10000015A /* TriggerProManageView.swift in Sources */,
 				00000000000051A10000015B /* PlayViewController.swift in Sources */,
+				38C9AE5CACF7F7F1D741F09C /* SingleScreenUSUMOverlay.swift in Sources */,
+				BA27ED901A60FB0753EB80C9 /* USUMInputMacroBridge.swift in Sources */,
 				00000000000051A10000015C /* MultiDiscBuilderView.swift in Sources */,
 				00000000000051A10000015D /* GameMetadataView.swift in Sources */,
 				00000000000051A10000015E /* MCD.swift in Sources */,
@@ -15427,6 +15441,8 @@
 				579094C2303C7D9100A53656 /* UIStackViewExtensions.swift in Sources */,
 				579094C3303C7D9100A53656 /* TriggerProManageView.swift in Sources */,
 				579094C4303C7D9100A53656 /* PlayViewController.swift in Sources */,
+				81249074440882183C8D8AD4 /* SingleScreenUSUMOverlay.swift in Sources */,
+				58412146920325CF8820A29F /* USUMInputMacroBridge.swift in Sources */,
 				579094C5303C7D9100A53656 /* MultiDiscBuilderView.swift in Sources */,
 				579094C6303C7D9100A53656 /* GameMetadataView.swift in Sources */,
 				579094C7303C7D9100A53656 /* MCD.swift in Sources */,
@@ -15910,6 +15926,8 @@
 				57BF60FF2FE3215B0073D318 /* UIStackViewExtensions.swift in Sources */,
 				57D483A43020EDB50030A771 /* TriggerProManageView.swift in Sources */,
 				57CDCEAE2FD5CBD3005BA4C8 /* PlayViewController.swift in Sources */,
+				FE83245F44B1998761A684A1 /* SingleScreenUSUMOverlay.swift in Sources */,
+				4B1E617E86D9DD796F550DC3 /* USUMInputMacroBridge.swift in Sources */,
 				57D48450302330060030A771 /* MultiDiscBuilderView.swift in Sources */,
 				57D941F8302BFC9400C06208 /* GameMetadataView.swift in Sources */,
 				57CDCEB02FD5CBD3005BA4C8 /* MCD.swift in Sources */,
@@ -16385,6 +16403,8 @@
 				57BF61002FE3215B0073D318 /* UIStackViewExtensions.swift in Sources */,
 				57D483A33020EDB50030A771 /* TriggerProManageView.swift in Sources */,
 				575FF91D2D350F210043B2F3 /* PlayViewController.swift in Sources */,
+				BCED3A97F03F1FE8E839DFFA /* SingleScreenUSUMOverlay.swift in Sources */,
+				D96F75FA0B7ADC573FE30152 /* USUMInputMacroBridge.swift in Sources */,
 				57D48451302330060030A771 /* MultiDiscBuilderView.swift in Sources */,
 				57D941F9302BFC9400C06208 /* GameMetadataView.swift in Sources */,
 				5706B0452DFBF7DF0066122E /* MCD.swift in Sources */,

@@ -18,6 +18,7 @@ import StoreKit
 import AVFoundation
 import Kingfisher
 import MetalKit
+import SwiftUI
 
 //MARK: 主类
 class PlayViewController: GameViewController {
@@ -68,6 +69,9 @@ class PlayViewController: GameViewController {
     private var shortcutsButtonContainer: ShortcutButtonContainerView
     //渲染视图
     private var gameMetalView: UIView? = nil
+    // USUM single-screen overlay (Stage 1): hosting controller for the
+    // translucent battle dock. Nil until attached; attach is idempotent.
+    private var usumOverlayHostingController: UIHostingController<SingleScreenUSUMOverlay>?
     //3DS核心
     private var citraCore: ThreeDSEmulatorBridge? = nil
     //JGenesis核心
@@ -2725,6 +2729,31 @@ extension PlayViewController {
         }
     }
     
+    // MARK: - USUM single-screen overlay (Stage 1)
+    /// Mounts the translucent USUM battle dock over the game view, 3DS only.
+    /// Gated on the verified 3DS check (manicGame.gameType == ._3ds, the
+    /// same check PlayViewController itself uses, e.g. simBlowing()).
+    /// Idempotent: safe to call from both the Citra and the Libretro
+    /// (Azahar) view-setup paths and from repeated layout passes.
+    private func attachUSUMSingleScreenOverlayIfNeeded() {
+        guard manicGame.gameType == ._3ds else { return }
+        guard usumOverlayHostingController == nil else { return }
+        guard gameMetalView != nil else { return }
+        let hosting = UIHostingController(rootView: SingleScreenUSUMOverlay())
+        hosting.view.backgroundColor = .clear
+        hosting.view.translatesAutoresizingMaskIntoConstraints = false
+        addChild(hosting)
+        view.addSubview(hosting.view)
+        NSLayoutConstraint.activate([
+            hosting.view.topAnchor.constraint(equalTo: view.topAnchor),
+            hosting.view.bottomAnchor.constraint(equalTo: view.bottomAnchor),
+            hosting.view.leadingAnchor.constraint(equalTo: view.leadingAnchor),
+            hosting.view.trailingAnchor.constraint(equalTo: view.trailingAnchor)
+        ])
+        hosting.didMove(toParent: self)
+        usumOverlayHostingController = hosting
+    }
+
     private func updateCitra3DSViews() {
 #if !SIMULATOR
         guard manicGame.isCitra3DS else { return }
@@ -2748,6 +2777,8 @@ extension PlayViewController {
             gameMetalView.snp.makeConstraints { make in
                 make.edges.equalTo(controllerView)
             }
+            // USUM single-screen overlay (Stage 1, Citra-core path).
+            attachUSUMSingleScreenOverlayIfNeeded()
             let jitEnable = LibretroCore.jitAvailable() ? manicGame.jit : false
             if jitEnable {
                 setupUniversalScript(gameType: ._3ds)
@@ -2880,6 +2911,8 @@ extension PlayViewController {
                         make.edges.equalTo(self.gameView)
                     }
                 }
+                // USUM single-screen overlay (Stage 1, Azahar/Libretro path).
+                attachUSUMSingleScreenOverlayIfNeeded()
                 gameMetalView.isHidden = true
                 if let corePath = self.manicGame.libretroCorePath {
                     var compltion: (([AnyHashable: Any]?)-> Void)? = nil
